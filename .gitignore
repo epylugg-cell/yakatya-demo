@@ -1,0 +1,4 @@
+node_modules/
+build-result.json
+*.log
+.DS_Store
